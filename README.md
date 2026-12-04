@@ -72,6 +72,17 @@ The overall accuracy is calculated from the confusion matrix presented in the re
 
 **Authors:** Gayathri S, Jeya Prakash Kadambarajan, Harita S, Rakshani T and Gayathri K.
 
+**Publisher:** IEEE
+
+**Conference:** 2025 International Conference on Computing and Communication Technologies (ICCCT)
+
+**Publication Year:** 2025
+
+**DOI:** 10.1109/ICCCT63501.2025.11019856
+
+**Publication Link:** [IEEE Research Paper](https://doi.org/10.1109/ICCCT63501.2025.11019856)
+
+
 ## Research Areas
 
 - Digital Signal Processing
