@@ -101,6 +101,10 @@ The overall accuracy is calculated from the confusion matrix presented in the re
 
 ## Project Status
 
-Research documentation and experimental results are presented. Source code and dataset availability are yet to be confirmed.
+- Voice signal analysis using Python and Google Colab.
+- Temporal and spectral feature extraction.
+- Acoustic analysis using MFCC and spectrograms.
+- Experimental visualisation of male and female voice signals.
+- Machine learning-based voice disorder detection research.
+- Research published at IEEE ICCCT 2025.
 
-This project is intended for academic and research purposes and is not a clinically validated diagnostic tool.
